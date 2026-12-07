@@ -38,9 +38,9 @@ Individual Footprint Categories
 
 **🛠 Tools & Technologies**
 
-Kaggle: Dataset sourcing
-Microsoft Excel: Data cleaning , exploration and preparation
-Power BI: Data modelling, DAX, interactive visualisations and dashboard development
+**Kaggle:** Dataset sourcing
+**Microsoft Excel:** Data cleaning , exploration and preparation
+**Power BI:** Data modelling, DAX, interactive visualisations and dashboard development
 
 **🎯 Project Objective**
 
